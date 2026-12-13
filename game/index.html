@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberbound — a roguelike deckbuilder</title>
+<meta name="description" content="Emberbound: climb the Ashen Ascent in a roguelike deckbuilder. Draft cards, read enemy intents, spend energy wisely, and snuff out The Hollow Furnace.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 C70 35 82 52 82 70 A32 32 0 1 1 18 70 C18 52 32 35 50 5Z' fill='%23f28c28'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #120a18; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: system-ui, sans-serif; }
+  canvas {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    box-shadow: 0 18px 70px rgba(0,0,0,0.65);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Emberbound roguelike deckbuilder game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
